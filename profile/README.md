@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://maamoru.my.id">Live Website</a> ·
+  <a href="https://youtu.be/e2guijHJPCM">Video Demo (YouTube)</a> ·
   <a href="https://api.maamoru.my.id/health">Backend Health</a> ·
   <a href="https://github.com/Maamoru/Mamoru-FE">Frontend</a> ·
   <a href="https://github.com/Maamoru/Mamoru-BE">Backend</a> ·
